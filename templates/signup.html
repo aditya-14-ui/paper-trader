@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}Sign up{% endblock %}
+{% block content %}
+<h2>Create an account</h2>
+<form method="post" style="max-width: 22rem;">
+  <div class="mb-3">
+    <label class="form-label">Username</label>
+    <input name="username" class="form-control" required>
+  </div>
+  <div class="mb-3">
+    <label class="form-label">Password</label>
+    <input name="password" type="password" class="form-control" required>
+  </div>
+  <button class="btn btn-primary">Sign up</button>
+</form>
+{% endblock %}

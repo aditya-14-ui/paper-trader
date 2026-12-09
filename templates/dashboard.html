@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Dashboard{% endblock %}
+{% block content %}
+<h2>Welcome, {{ current_user.username }}</h2>
+<div class="card" style="max-width: 24rem;">
+  <div class="card-body">
+    <p class="text-muted mb-1">Virtual cash</p>
+    <p class="display-6">{{ "{:,.2f}".format(current_user.cash_balance) }}</p>
+  </div>
+</div>
+{% endblock %}
